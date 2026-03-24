@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="description"
+      content="Découvrez nos formules spécialement conçues pour une expérience gastronomique complète. Des combinaisons parfaites de pizzas, burgers, accompagnements et boissons. Profitez de l'excellence culinaire avec nos formules exclusives."
+    />
+    <meta
+      name="keywords"
+      content="Formules repas, combinaisons de plats, expérience culinaire complète, offres spéciales"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      Nos Formules - Des Combinaisons Parfaites pour une Expérience Complète
+    </title>
+    <meta
+      property="og:title"
+      content="Nos Formules - Des Combinaisons Parfaites pour une Expérience Complète"
+    />
+    <meta
+      property="og:description"
+      content="Découvrez nos formules spécialement conçues pour une expérience gastronomique complète. Des combinaisons parfaites de pizzas, burgers, accompagnements et boissons."
+    />
+    <meta property="og:image" content="URL_DE_L_IMAGE" />
+    <meta property="og:url" content="URL_DE_LA_PAGE" />
+
+    <!-- FAVICON AND TOUCH ICONS -->
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon" />
+    <!--<link rel="apple-touch-icon" sizes="152x152" href="images/apple-touch-icon-152x152.png">
+	<link rel="apple-touch-icon" sizes="120x120" href="images/apple-touch-icon-120x120.png">
+	<link rel="apple-touch-icon" sizes="76x76" href="images/apple-touch-icon-76x76.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+	<link rel="icon" href="images/apple-touch-icon.png" type="image/x-icon">-->
+    <!-- GOOGLE FONTS -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap"
+      rel="stylesheet"
+    />
+    <!-- BOOTSTRAP CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <!-- FONT ICONS -->
+    <link
+      href="https://use.fontawesome.com/releases/v5.11.0/css/all.css"
+      rel="stylesheet"
+      crossorigin="anonymous"
+    />
+    <link href="css/flaticon.css" rel="stylesheet" />
+    <!-- PLUGINS STYLESHEET -->
+    <link href="css/menu.css" rel="stylesheet" />
+    <link href="css/magnific-popup.css" rel="stylesheet" />
+    <link href="css/flexslider.css" rel="stylesheet" />
+    <link href="css/owl.carousel.min.css" rel="stylesheet" />
+    <link href="css/owl.theme.default.min.css" rel="stylesheet" />
+    <link href="css/jquery.datetimepicker.min.css" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css"
+      rel="stylesheet"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/cookieconsent.css" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/responsive.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <style>
+      .error-border {
+        border-color: red !important;
+        color: red !important;
+      }
+      .error-border::placeholder {
+        color: red !important;
+      }
+      #cookie-btn {
+        position: fixed;
+        width: 12em;
+        height: 2.5em;
+        bottom: -27px;
+        right: 20px;
+        font-size: 1em;
+        background-color: rgba(227, 0, 14, 0.95);
+        color: #fff;
+        border: 1px rgba(227, 0, 14, 0.95) solid;
+        cursor: pointer;
+        border-radius: 4px;
+        z-index: 999;
+        transition: bottom 0.5s ease-in-out;
+      }
+      #cookie-btn:hover {
+        background-color: #fff;
+        color: rgba(227, 0, 14, 0.95);
+        border: 1px rgba(227, 0, 14, 0.95) solid;
+        bottom: -3px;
+      }
+    </style>
+  </head>
+
+  <body style="display: flex; justify-content: center; align-content: center">
+    <div style="max-width: 1950px; width: 100%; position: relative">
+      <!-- HEADER-1
+	============================================= -->
+    
+  <header
+  id="header-1"
+  class="header navik-header header-shadow center-menu-1 header-transparent"
+  style="max-width: 1950px; background: rgba(0, 0, 0, 0.7); position: fixed; top: 0; width: 100%; z-index: 1000;"
+>
+  <div class="container">
+    <div
+      class="navik-header-container"
+      style="display: flex; align-items: center; justify-content: space-between; padding: 15px 0;"
+    >
+      <!-- Call Button -->
+      <div class="callusbtn" style="margin-right: 20px;">
+        <a href="tel:0033645997546" aria-label="Appeler le restaurant" style="color: #f7be27; font-size: 20px;">
+          <i class="fas fa-phone"></i>
+        </a>
+      </div>
+
+      <!-- Logo -->
+      <div
+        class="logo"
+        data-mobile-logo="images/logo-03.png"
+        data-sticky-logo="images/logo-03.png"
+        style="animation: fadeIn 1.2s;"
+      >
+        <a href="/">
+          <img
+            src="images/logo-03.png"
+            alt="header-logo"
+            style="height: 70px; transition: transform 0.3s;"
+            onmouseover="this.style.transform='scale(1.1)'"
+            onmouseout="this.style.transform='scale(1)'"
+          />
+        </a>
+      </div>
+
+      <!-- Burger Menu -->
+      <div class="burger-menu" style="cursor: pointer;">
+        <div class="line-menu line-half first-line" style="background-color: #fff;"></div>
+        <div class="line-menu" style="background-color: #fff;"></div>
+        <div class="line-menu line-half last-line" style="background-color: #fff;"></div>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="navik-menu menu-caret navik-yellow" style="flex-grow: 1;">
+        <ul
+          class="top-list"
+          style="
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            justify-content: center;
+            animation: fadeInLeft 1.5s;
+          "
+        >
+          <li><a href="index.html" class="activeMenu" style="color: #fff;">Accueil</a></li>
+          <li><a href="a_propos_de_nous.html" style="color: #fff;">À propos de nous</a></li>
+          <li>
+            <a href="index.html" style="color: #fff;">Notre Menu</a>
+            <ul
+              style="
+                position: absolute;
+                background: #333;
+                padding: 15px;
+                display: none;
+                box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+                border-radius: 8px;
+              "
+            >
+              <li>
+                <a href="menu/nos_pizzas.html" style="color: #f7be27;">
+                  <span class="flaticon-pizza-4 mr-10"></span>
+                  Nos Pizzas
+                </a>
+              </li>
+              <li>
+                <a href="menu/nos_burgers_smash_flats_ufo.html" style="color: #f7be27;">
+                  <span class="flaticon-burger mr-10"></span>
+                  Burgers
+                </a>
+              </li>
+              <li>
+                <a href="menu/nos_texmex_frites.html" style="color: #f7be27;">
+                  <span class="flaticon-french-fries mr-10"></span>
+                  Tex-Mex
+                </a>
+              </li>
+              <li>
+                <a href="menu/nos_desserts.html" style="color: #f7be27;">
+                  <span class="flaticon-doughnut mr-10"></span>
+                  Desserts
+                </a>
+              </li>
+              <li>
+                <a href="menu/nos_boissons.html" style="color: #f7be27;">
+                  <span class="flaticon-drink mr-10"></span>
+                  Boissons
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+        <ul
+          class="phone-list"
+          style="
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            animation: fadeInRight 1.5s;
+          "
+        >
+          <li><a href="nos_formules.html" style="color: #fff;">Nos formules</a></li>
+          <li><a href="contactez_nous.html" style="color: #fff;">Contactez-nous</a></li>
+          <li>
+            <a
+              href="tel:0033600000000"
+              style="font-size: 24px; color: #f7be27; font-weight: bold;"
+              class="animate__animated animate__bounceInRight"
+            >
+              0600.00.00.00
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+    
+
+         
+
+        <!-- PROMO-9
+		============================================= -->
+        <section id="promo-9" class="wide-100 promo-section division">
+          <div class="container" id="menu-6">
+            <div class="section-title text-center">
+              <h5 
+                class="h5-xl posts-category text-center mb-50 position-relative"
+                data-aos="flip-down"
+                style="font-size: 28px; font-weight: 600; font-family: 'Poppins', sans-serif; letter-spacing: 1px; color: #2c3e50; margin-bottom: 60px;"
+              >
+                <span style="display: inline-block; background: #e74c3c; color: #fff; padding: 10px 20px; border-radius: 30px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);">
+                  Nos formules uniques chez <strong>STRIKE-FOOD</strong>
+                </span>
+              </h5>
+            </div>
+            
+            <div id="pb-9-1" class="pbox-9 mb-40" data-aos="fade-right">
+              <div class="row d-flex align-items-center">
+                <div class="col-lg-7">
+                  <div class="menu-6-item bg-white">
+                    <div class="menu-6-img rel">
+                      <div class="hover-overlay">
+                        <img
+                          class="img-fluid"
+                          src="images/formules-burger-faim-grande.jpg"
+                          alt="menu-image"
+                        />
+                        <div class="menu-img-zoom ico-25">
+                          <a
+                            href="images/formules-burger-faim-grande.jpg"
+                            class="image-link"
+                          >
+                            <span class="flaticon-zoom"></span>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-5">
+                  <div class="pbox-9-txt">
+                    <h2 class="h2-lg">FORMULE Double FAIM</h2>
+                    <p class="p-lg">
+                      2 x Smash <br />Frites maison <br />1 Boisson 33cl
+                    </p>
+                    <div class="pbox-9-price">
+                      <p><span class="meat-color">15.90 €</span></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div id="pb-9-2" class="pbox-9 mb-40" data-aos="fade-left">
+              <div class="row d-flex align-items-center m-row">
+                <div class="col-lg-5 m-bottom">
+                  <div class="pbox-9-txt">
+                    <h2 class="h2-lg">FORMULE SPÉCIAL Strike</h2>
+                    <p class="p-lg">
+                      4 x Smash <br />2 Frites <br />2 Boisson 33 cl
+                    </p>
+                    <div class="pbox-9-price">
+                      <p><span class="meat-color">30.90 €</span></p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-7 m-top">
+                  <div class="menu-6-item bg-white">
+                    <div class="menu-6-img rel">
+                      <div class="hover-overlay">
+                        <img
+                          class="img-fluid"
+                          src="images/formules-special-strike-grande.jpg"
+                          alt="menu-image"
+                        />
+                        <div class="menu-img-zoom ico-25">
+                          <a
+                            href="images/formules-special-strike-grande.jpg"
+                            class="image-link"
+                          >
+                            <span class="flaticon-zoom"></span>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- NEWSLETTER-1
+		============================================= -->
+        <section
+          id="newsletter-1"
+          class="mb-20 mt-20 newsletter-section division"
+        >
+          <div class="container">
+            <div class="inner-bg bg-lightgrey">
+              <div class="row">
+                <div class="col-md-10 col-xl-8 mr-auto ml-auto">
+                  <div
+                    class="newsletter-txt text-center"
+                    data-aos="zoom-in-down"
+                  >
+                    <h3 class="h3-sm">Rester en contact</h3>
+                    <p class="p-md grey-color">
+                      Suivez-nous et dégustez des plats de qualité
+                    </p>
+                    <form class="newsletter-form">
+                      <div class="input-group">
+                        <input
+                          type="text"
+                          class="form-control"
+                          placeholder="Saisissez votre email..."
+                          id="emailInput"
+                          oninput="removeErrorClass()"
+                        />
+                        <span class="input-group-btn">
+                          <button
+                            type="button"
+                            class="btn btn-red tra-red-hover"
+                            onclick="validateForm()"
+                          >
+                            Contacter
+                          </button>
+                        </span>
+                      </div>
+                      <label for="emailInput" class="form-notification"></label>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- BANNER-4
+        ============================================= -->
+        <!--<section
+        id="banner-4"
+        class="bg-fixed wide-100 banner-section division"
+        data-aos="fade-left"
+      >
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-10 col-xl-8 ms-auto me-auto">
+              <div
+                class="banner-4-txt text-center"
+                data-aos="fade-right"
+                data-aos-delay="300"
+                data-aos-duration="300"
+                data-aos-once="true"
+              >
+                <h4 class="h4-xl">Commande à emporter</h4>
+                <h2>Service rapide</h2>
+                <p class="p-lg">
+                  Vous pouvez commander directement par téléphone, on se
+                  chargera de préparer votre commande en un temps record.
+                </p>
+                <a
+                  href="tel:0033645997546"
+                  class="btn btn-lg btn-red tra-red-hover"
+                  >Appeler</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>-->
+
+        <!-- PROMO-11
+		============================================= -->
+        <section
+          id="promo-11"
+          class="bg-fixedm promo-section division"
+          data-aos="fade-up"
+        >
+          <div class="container">
+            <div class="row d-flex align-items-center">
+              <div class="col-md-5 col-lg-4">
+                <div
+                  class="pbox-11-txt mb-40 white-color"
+                  data-aos="fade-down-right"
+                >
+                  <h3 class="h3-lg">Le Smooky</h3>
+                  <h3>Goût fumé</h3>
+                  <p class="p-md">
+                    le best-seller de notre gamme de burgers faits maison
+                  </p>
+                  <a
+                    href="tel:0033645997546"
+                    class="btn btn-lg btn-red tra-white-hover"
+                    >Appeler</a
+                  >
+                </div>
+              </div>
+              <div class="col-md-7 col-lg-6">
+                <div class="pbox-11-img mb-40">
+                  <img
+                    class="img-fluid"
+                    src="images/promo-11-img.png"
+                    alt="promo-image"
+                    data-aos="flip-right"
+                  />
+                  <div
+                    class="red-badge price-badge-lg bg-fixedm"
+                    data-aos="zoom-out"
+                  >
+                    <div class="badge-txt white-color">
+                      <h5 class="h5-xl">Seul à</h5>
+                      <h3 class="h3-sm">10 €</h3>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-2">
+                <div
+                  class="pbox-11-link text-center white-color"
+                  data-aos="fade-left"
+                >
+                  <a href="menu/nos_burgers_smash_flats_ufo.html">
+                    <img
+                      class="img-fluid"
+                      src="images/menu/burger-02.png"
+                      alt="promo-image"
+                    />
+                    <p>Burger au bacon ultime</p>
+                  </a>
+                </div>
+                <div
+                  class="pbox-11-link text-center mb-40 white-color"
+                  data-aos="fade-left"
+                >
+                  <a href="menu/nos_burgers_smash_flats_ufo.html">
+                    <img
+                      class="img-fluid"
+                      src="images/menu/burger-05.png"
+                      alt="promo-image"
+                    />
+                    <p>Burger au poulet grillé</p>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <button id="cookie-btn" data-cc="show-preferencesModal">
+          Gérer le consentement
+        </button>
+
+        <footer id="footer-4" class="footer division" style="background-color: #fafafa; color: #333; padding-top: 250px; padding-bottom: 40px;">
+          <div class="container">
+            <div class="row">
+              <!-- Logo and Info -->
+              <div class="col-xl-3 mb-4">
+                <div class="footer-info text-center" data-aos="fade-right">
+                  <div class="footer-logo mb-3">
+                    <img src="images/logo-01.png" alt="footer-logo" style="max-width: 100px; filter: drop-shadow(2px 2px 5px rgba(0, 0, 0, 0.2));" />
+                  </div>
+                  <p style="font-size: 18px; line-height: 1.8; color: #555;">
+                    <a href="menu/nos_pizzas.html" style="color: #090909; font-weight: bold;">Pizzas,</a>
+                    <a href="menu/nos_burgers_smash_flats_ufo.html" style="color: #090909; font-weight: bold;">Burgers,</a>
+                    <a href="menu/nos_texmex_frites.html" style="color: #090909; font-weight: bold;">Tex-Mex,</a>
+                    <a href="menu/nos_desserts.html" style="color: #090909; font-weight: bold;">Desserts,</a>
+                    <a href="menu/nos_boissons.html" style="color: #090909; font-weight: bold;">Boissons.</a>
+                  </p>
+                </div>
+              </div>
+        
+              <!-- Follow Us -->
+              <div class="col-md-4 col-lg-3 mb-4">
+                <div class="footer-socials-links text-center" data-aos="fade-up">
+                  <h5 style="color: #090909; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; font-size: 20px;">Suivez-nous</h5>
+                  <p style="color: #555; margin: 10px 0; font-size: 18px;">96 Rue du Poteau<br />75018, Paris</p>
+                  <p>
+                    <a href="mailto:contact@strike-food.com" style="color: #090909; font-weight: bold; text-decoration: underline; font-size: 18px;">contact@strike-food.com</a>
+                  </p>
+                  <ul class="foo-socials list-inline mt-3">
+                    <li class="list-inline-item">
+                      <a href="https://www.instagram.com/strike.food_/" target="_blank">
+                        <i class="fab fa-instagram" style="font-size: 36px; color: #090909; transition: transform 0.3s;"></i>
+                      </a>
+                    </li>
+                    <li class="list-inline-item">
+                      <a href="https://www.facebook.com/share/Uf6BJAiUexCNYzrG/?mibextid=qi2Omg" target="_blank">
+                        <i class="fab fa-facebook-f" style="font-size: 36px; color: #090909; transition: transform 0.3s;"></i>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+        
+              <!-- Hours -->
+              <div class="col-md-4 col-lg-3 mb-4">
+                <div class="footer-info text-center" data-aos="fade-up">
+                  <h5 style="color: #090909; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; font-size: 20px;">Heures d'ouverture</h5>
+                  <p style="color: #555; margin: 10px 0; font-size: 18px;">Vous êtes les bienvenus à tout moment</p>
+                  <p style="color: #090909; font-weight: bold; font-size: 24px;">7/7 : de 11:00 à 2:00</p>
+                </div>
+              </div>
+        
+              <!-- Contact -->
+              <div class="col-md-4 col-lg-3 mb-4">
+                <div class="footer-contacts text-center" data-aos="fade-up">
+                  <h5 style="color: #090909; font-weight: bold; text-transform: uppercase; letter-spacing: 1px; font-size: 20px;">Commandez</h5>
+                  <p style="color: #555; margin: 10px 0; font-size: 18px;">Service rapide</p>
+                  <p>
+                    <a href="tel:0033600000000" style="font-size: 28px; color: #090909; font-weight: bold; text-decoration: none; transition: color 0.3s;">
+                      0600.00.00.00
+                    </a>
+                  </p>
+                  <p class="mt-3">
+                    <a href="contactez_nous.html" style="color: #fcf9f9; text-decoration: underline; font-size: 18px;">Contactez-nous</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        
+          <!-- Bottom Footer -->
+          <div class="bottom-footer mt-4" style="background-color: #fafafa; padding: 20px 0; border-top: 2px solid #e74c3c;">
+            <div class="container">
+              <div class="row align-items-center">
+                <!-- Left Column: Copyright -->
+                <div class="col-md-5 col-lg-6 text-center text-md-left mb-3 mb-md-0">
+                  <p style="font-size: 18px; color: #555; margin: 0;" data-aos="fade-right">
+                    &copy; 2024 <span style="color: #e74c3c; font-weight: bold;">STRIKE</span>. Tous droits réservés.
+                    <br />
+                    Réalisé par 
+                    <strong>
+                      <a href="https://bg-management.com/" target="_blank" style="color: #e74c3c; text-decoration: none; border-bottom: 1px solid #e74c3c;">BGM</a>
+                    </strong>
+                  </p>
+                </div>
+        
+                <!-- Right Column: Links -->
+                <div class="col-md-7 col-lg-6 text-center text-md-right">
+                  <ul class="list-inline" style="margin: 0; padding: 0;" data-aos="fade-left">
+                    <li class="list-inline-item">
+                      <a href="cgv.html" style="color: #e74c3c; font-size: 18px; text-decoration: none; padding: 0 10px; border-bottom: 1px solid transparent; transition: border-color 0.3s;">
+                        CGV
+                      </a>
+                    </li>
+                    <li class="list-inline-item">
+                      <a href="mentions_legales.html" style="color: #e74c3c; font-size: 18px; text-decoration: none; padding: 0 10px; border-bottom: 1px solid transparent; transition: border-color 0.3s;">
+                        Mentions Légales
+                      </a>
+                    </li>
+                    <li class="list-inline-item">
+                      <a href="confidentialite.html" style="color: #e74c3c; font-size: 18px; text-decoration: none; padding: 0 10px; border-bottom: 1px solid transparent; transition: border-color 0.3s;">
+                        Confidentialité
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        
+          <!-- AOS Animation -->
+          <script>
+            AOS.init({
+              duration: 1200,
+              easing: 'ease-in-out',
+            });
+          </script>
+        </footer>
+        
+        
+        
+      </div>
+    </div>
+
+    <!-- EXTERNAL SCRIPTS
+	============================================= -->
+    <script src="js/jquery-3.5.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/modernizr.custom.js"></script>
+    <script src="js/jquery.easing.js"></script>
+    <script src="js/jquery.appear.js"></script>
+    <script src="js/jquery.scrollto.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/materialize.js"></script>
+    <script src="js/jquery.flexslider.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/contact-form.js"></script>
+    <script src="js/comment-form.js"></script>
+    <script src="js/booking-form.js"></script>
+    <script src="js/jquery.datetimepicker.full.js"></script>
+    <script src="js/jquery.validate.min.js"></script>
+    <script src="js/jquery.ajaxchimp.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <!-- Custom Script -->
+    <script type="module" src="cookieconsent-config.js"></script>
+    <script src="js/custom.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      toastr.options = {
+        closeButton: true,
+        debug: false,
+        newestOnTop: false,
+        progressBar: true,
+        positionClass: "toast-bottom-left",
+        preventDuplicates: false,
+        onclick: null,
+        showDuration: "300",
+        hideDuration: "1000",
+        timeOut: "5000",
+        extendedTimeOut: "1000",
+        showEasing: "swing",
+        hideEasing: "linear",
+        showMethod: "fadeIn",
+        hideMethod: "fadeOut",
+      };
+      function passerMenu(m) {
+        var parametreValue = m;
+        sessionStorage.setItem("m", parametreValue);
+        window.location.href = "notre_menu.html";
+      }
+      function validateForm() {
+        var email = document.getElementById("emailInput").value;
+        var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (email.trim() === "" || !emailRegex.test(email)) {
+          emailInput.classList.add("error-border");
+          toastr.error("Vous n’êtes pas abonner, Réessayez !");
+          return false;
+        }
+        //localStorage.setItem('email', email);
+        //window.location.href = "/contactez-nous.html";
+        toastr.success(
+          "Vous êtes abonner, Vous recevrez un mail de bienvenue, Merci."
+        );
+        return false;
+      }
+      function removeErrorClass() {
+        document.getElementById("emailInput").classList.remove("error-border");
+      }
+    </script>
+  </body>
+</html>

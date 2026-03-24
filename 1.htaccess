@@ -1,0 +1,53 @@
+RewriteEngine On
+RewriteBase /
+
+# Redirection vers www.strike-food.com
+#RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+#RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
+
+# Redirection vers la racine pour toutes les erreurs
+ErrorDocument 401 /
+ErrorDocument 403 /
+ErrorDocument 404 /
+ErrorDocument 500 /
+
+# Redirection permanente vers / pour certaines pages
+Redirect 301 /wp-login.php /
+Redirect 301 /xmlrpc.php /
+Redirect 301 /api.php /
+Redirect 301 /lequ.php /
+Redirect 301 /action.php /
+Redirect 301 /log_in.php /
+
+# Redirection permanente vers www.strike-food.com pour certaines pages
+Redirect 301 /api.php https://strike-food.com/
+Redirect 301 /log_in.php https://strike-food.com/
+
+# Force www.strike-food.com
+#RewriteCond %{HTTP_HOST} ^strike-food\.com [NC]
+#RewriteRule ^(.*)$ https://strike-food.com/$1 [L,R=301,NC]
+
+# Rediriger vers la page d'accueil si l'URL ne correspond à aucune de celles que vous avez
+RewriteCond %{REQUEST_URI} !^/
+RewriteCond %{REQUEST_URI} !^/a_propos_de_nous\.html$
+RewriteCond %{REQUEST_URI} !^/contactez_nous\.html$
+RewriteCond %{REQUEST_URI} !^/mentions_legales\.html$
+RewriteCond %{REQUEST_URI} !^/confidentialite\.html$
+RewriteCond %{REQUEST_URI} !^/nos_formules\.html$
+RewriteCond %{REQUEST_URI} !^/nos_pizzas\.html$
+RewriteCond %{REQUEST_URI} !^/notre_menu\.html$
+RewriteCond %{REQUEST_URI} !^/politique-cookie\.html$
+RewriteRule ^ https://strike-food.com/ [R=301,L]
+
+# Force HTTPS
+#RewriteCond %{HTTPS} !=on
+#RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301,NE]
+
+# Désactiver l'indexation des répertoires
+Options -Indexes
+
+# Bloquer le hotlinking
+#RewriteCond %{HTTP_REFERER} !^$
+#RewriteCond %{HTTP_REFERER} !^http://(www\.)?strike-food.com/.*$ [NC]
+#RewriteRule \.(gif|jpg)$ - [F]
+

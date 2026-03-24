@@ -1,0 +1,28 @@
+# Permet à tous les robots d'exploration d'accéder au site
+User-agent: *
+Allow: /
+
+# Bloque l'accès à certains répertoires et pages
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /xmlrpc.php
+Disallow: /api.php
+Disallow: /lequ.php
+Disallow: /action.php
+Disallow: /log_in.php
+Disallow: /404.html
+Disallow: /page-not-found.html
+Disallow: /unauthorized.html
+allow: /
+allow: /a_propos_de_nous.html
+allow: /contactez_nous.html
+allow: /cgv.html
+allow: /mentions_legales.html
+allow: /confidentialite.html
+allow: /nos_formules.html
+allow: /nos_pizzas.html
+allow: /notre_menu.html
+allow: /politique-cookie.html
+
+# Ajoutez votre sitemap pour aider les moteurs de recherche à comprendre la structure de votre site
+Sitemap: https://strike-food.com/sitemap.xml
